@@ -1,11 +1,20 @@
 import { uniformConfig } from "@uniformdev/cli/config";
 
 export default uniformConfig({
-  preset: "all",
-  disableEntities: ["webhook", "policyDocument"],
+  preset: "none",
   config: {
     serialization: {
       mode: "merge",
+      entitiesConfig: {
+        locale: {},
+        component: {},
+        composition: {},
+        componentPattern: {},
+        compositionPattern: {},
+        contentType: {},
+        entry: {},
+        entryPattern: {},
+      },
     },
   },
 });
